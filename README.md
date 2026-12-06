@@ -16,6 +16,8 @@ MarineLives is a volunteer collaboration launched in 2012. Its transcriptions ar
 
 `tools/hca_deposition_segmenter/` holds the hca-deposition-segmenter Claude skill, v1.4 (26 April 2026), and its README, added on 24 November 2026. It is a set of written instructions and reference lists for Claude, not a program: it splits a volume file from this repository into individual depositions and records deponent, date, case and place, with a check by the historian before anything is marked up. It was tested on HCA 13/71, ff.1r to 149v. Two of its reference files are derived from the SOLM-2025 database (Signs of Literacy in Manuscripts) as aggregate patterns, not records.
 
+`tools/common_crawl_check/`, added on 18 November 2026, records which pages of the MarineLives wiki, of this repository and of the Stadsarchief Amsterdam's sites are in Common Crawl, the open web archive most language models are trained on. About 8,600 wiki pages had been captured by the end of 2025, among them 5,495 folio transcriptions. No page of this repository was found. Its README gives the findings, the scripts and how to repeat the check.
+
 ## Reading the text
 
 Spelling, capitalisation and abbreviation are the scribes' own, not errors to be corrected: in HCA 13/71, for example, about seven words in ten are in a spelling that is not the modern one. In the edited volumes some common abbreviations have been expanded ("videlicet", "the"); in the raw HCA 13/125 file they stand as written ("vizt", "ye"), with `[?]` after a doubtful word and `[illegible]` for an unread stretch.
@@ -57,3 +59,5 @@ Questions, corrections and requests for page images: on application to Colin Gre
 *README version 2.2, 20 November 2026: adds the Licence section and the `LICENSE` file (CC BY 4.0; MIT for the code in `tools/`), how to cite MarineLives, and `CITATION.cff`, at Colin Greenstreet's instruction. Drafted by Claude in Claude Code.*
 
 *README version 2.3, 24 November 2026: adds the deposition segmenter to Tools, and its MIT licence file (Colin Greenstreet's choice). Drafted by Claude Opus 5.5 in Claude Code.*
+
+*README version 2.4, 6 December 2026: adds the Common Crawl check to Tools (made 18 November 2026 on a side branch, merged into main at Colin Greenstreet's instruction), with its MIT licence file. Drafted by Claude Opus 5.5 in Claude Code.*
