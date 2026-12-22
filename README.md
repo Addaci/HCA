@@ -2,7 +2,7 @@
 
 *Depositions and answers from the English High Court of Admiralty, transcribed by MarineLives and free to search, download and reuse.*
 
-Sailors, merchants, shipwrights, lightermen, Thames shoreline tradesmen, widows and passengers gave sworn evidence to the High Court of Admiralty in London. Their words survive in the series HCA 13 at The National Archives, Kew. This repository holds text from twenty-eight of its volumes: about 4 million words from twenty-seven books of depositions, and one book of personal answers.
+Sailors, merchants, shipwrights, lightermen, Thames shoreline tradesmen, widows and passengers gave sworn evidence to the High Court of Admiralty in London. Their words survive in the series HCA 13 at The National Archives, Kew. This repository holds text from twenty-nine of its volumes: more than 4 million words from twenty-eight books of depositions, and one book of personal answers. Most volumes are partial.
 
 The transcriptions come from [MarineLives](https://www.marinelives.org/wiki/MarineLives), a volunteer project started in 2012.
 
@@ -13,6 +13,7 @@ The transcriptions come from [MarineLives](https://www.marinelives.org/wiki/Mari
 | If you want to | Go to |
 |---|---|
 | Read or search text transcribed by hand | [Seven volumes, 1650 to 1669](#seven-volumes-transcribed-by-hand) |
+| Follow the Silver Ships cases of the 1650s | [HCA 13/69, a thematic selection](#hca-1369-a-thematic-selection-on-the-silver-ships) |
 | Look at earlier and later volumes | [Twenty volumes, mostly machine-read](#twenty-volumes-mostly-machine-read) |
 | Search a whole volume read by an AI model | [HCA 13/125, unchecked](#one-volume-read-by-an-ai-model) |
 | Know what is held elsewhere | [Where the transcriptions are](#where-the-transcriptions-are) |
@@ -28,14 +29,14 @@ MarineLives keeps its HCA transcriptions in three places. Two are public and one
 | Place | Access | What it holds, for HCA 13/20 to HCA 13/79 |
 |---|---|---|
 | [MarineLives wiki](https://www.marinelives.org/wiki/MarineLives) | Public | About 7,500 pages transcribed by hand, beside the page images. |
-| This repository | Public | About 8,500 pages, as plain text files to search and reuse: the wiki's text of seven volumes, and lightly corrected text, mostly machine-read, from twenty more. |
+| This repository | Public | About 8,900 pages, as plain text files to search and reuse: the wiki's text of eight volumes, and lightly corrected text, mostly machine-read, from twenty more. |
 | Transkribus, MarineLives' working collection | Not public | About 34,300 page images, of which about 9,200 have text. Most of it is machine-read and uncorrected. |
 
 The three overlap, so the figures cannot be added together. Between them they hold text for roughly 16,500 to 18,200 different pages.
 
 **Not here yet.**
 
-- *On the wiki:* about 430 pages of HCA 13/69, and smaller numbers from HCA 13/54, 62, 66, 67 and 74.
+- *On the wiki:* smaller numbers of pages from HCA 13/54, 62, 66, 67 and 74.
 - *In Transkribus:* machine text for nearly all of HCA 13/43 and 13/45, and many more pages of HCA 13/44, 49, 50, 58, 61 and 64 than appear here.
 
 Volumes with very little text, or still being worked on, are held back until they are ready.
@@ -44,7 +45,7 @@ Figures for the wiki and Transkribus are from October 2026.
 
 ## Seven volumes transcribed by hand
 
-About three-quarters of the words here. MarineLives volunteers transcribed these pages from the images, almost all between 2013 and 2018, and the same text is on the MarineLives wiki. The wiki names the first transcriber of nearly every page. HCA 13/63 and 13/76 are partial, and many pages of HCA 13/76 are rough first readings.
+Nearly three-quarters of the words here. MarineLives volunteers transcribed these pages from the images, almost all between 2013 and 2018, and the same text is on the MarineLives wiki. The wiki names the first transcriber of nearly every page. HCA 13/63 and 13/76 are partial, and many pages of HCA 13/76 are rough first readings.
 
 | Volume | Years | Pages with text | Words |
 |---|---|--:|--:|
@@ -55,6 +56,15 @@ About three-quarters of the words here. MarineLives volunteers transcribed these
 | [HCA 13/72](transcriptions/HCA_13_72_Full_Volume_Processed_Text_EDITED_Ver.1.2_15062024.txt) | 1657 to 1659 | 1,038 | 505,000 |
 | [HCA 13/73](transcriptions/HCA_13_73_Full_Volume_Processed_Text_EDITED_Ver.1.1_20062024.txt) | 1659 to 1661 | 979 | 450,000 |
 | [HCA 13/76](transcriptions/HCA_13_76_Full_Volume_Processed_Text_EDITED_Ver.2.0_22122026.txt) | 1666 to 1669 | 181 | 70,000 |
+
+## HCA 13/69: a thematic selection on the Silver Ships
+
+**This is a selection by theme, not the volume.** [The file](transcriptions/HCA_13_69_Silver_Ships_Selection_Wiki_Text_Ver.1.0_22122026.txt) holds 436 pages, about 165,000 words, from 1654. MarineLives volunteers transcribed them by hand, mostly in 2015 and 2016. More than half the pages are only partly transcribed.
+
+- **What was chosen.** In July 2015 MarineLives photographed the part of the volume that concerns the three Silver Ships: the *Salvador* and the *Saint George* of Hamburg, and the *Sampson* of Lübeck. Eight opening pages on other matters stand at the end of the file, and transcriptions of some of the pages after them are on [an older wiki page](https://www.marinelives.org/wiki/MRP:_HCA_13/69).
+- **What is missing.** MarineLives holds about 560 images of a volume estimated at about 1,440 pages. Nearly 900 pages have not been photographed or read, so other cases heard in 1654 are largely absent. A person, ship or place not found here may still be in the volume.
+- **What is planned.** MarineLives plans to photograph the whole volume in the first half of 2027, and to read it with handwritten text recognition (HTR).
+- **How to cite it.** The volume has no folio numbers. Those in the file are MarineLives' own, and start again in each group of pages. Cite the image number, which is in every page heading.
 
 ## Twenty volumes, mostly machine-read
 
