@@ -12,8 +12,7 @@ The transcriptions come from [MarineLives](https://www.marinelives.org/wiki/Mari
 
 | If you want to | Go to |
 |---|---|
-| Read or search text transcribed by hand | [Seven volumes, 1650 to 1669](#seven-volumes-transcribed-by-hand) |
-| Follow the Silver Ships cases of the 1650s | [HCA 13/69, a thematic selection](#hca-1369-a-thematic-selection-on-the-silver-ships) |
+| Read or search text transcribed by hand | [Eight volumes, 1650 to 1669](#eight-volumes-transcribed-by-hand) |
 | Look at earlier and later volumes | [Twenty volumes, mostly machine-read](#twenty-volumes-mostly-machine-read) |
 | Search a whole volume read by an AI model | [HCA 13/125, unchecked](#one-volume-read-by-an-ai-model) |
 | Know what is held elsewhere | [Where the transcriptions are](#where-the-transcriptions-are) |
@@ -43,28 +42,22 @@ Volumes with very little text, or still being worked on, are held back until the
 
 Figures for the wiki and Transkribus are from October 2026.
 
-## Seven volumes transcribed by hand
+## Eight volumes transcribed by hand
 
-Nearly three-quarters of the words here. MarineLives volunteers transcribed these pages from the images, almost all between 2013 and 2018, and the same text is on the MarineLives wiki. The wiki names the first transcriber of nearly every page. HCA 13/63 and 13/76 are partial, and many pages of HCA 13/76 are rough first readings.
+About three-quarters of the words here. MarineLives volunteers transcribed these pages from the images, almost all between 2013 and 2018, and the same text is on the MarineLives wiki. The wiki names the first transcriber of nearly every page. HCA 13/63, 13/69 and 13/76 are partial, and many pages of the last two are only partly transcribed.
 
 | Volume | Years | Pages with text | Words |
 |---|---|--:|--:|
 | [HCA 13/63](transcriptions/HCA_13_63_Full_Volume_Processed_Text_EDITED_Ver.1.0_19062024.txt) | 1650 | 316 | 88,000 |
 | [HCA 13/68](transcriptions/HCA_13_68_Full_Volume_Processed_Text_EDITED_Ver.1.1_18062024.txt) | 1653 to 1654 | 1,064 | 445,000 |
+| [HCA 13/69](transcriptions/HCA_13_69_Silver_Ships_Selection_Wiki_Text_Ver.1.0_22122026.txt)\* | 1654 | 436 | 165,000 |
 | [HCA 13/70](transcriptions/HCA_13_70_Full_Volume_Processed_Text_EDITED_Ver.1.2_18062024.txt) | 1654 to 1656 | 1,481 | 738,000 |
 | [HCA 13/71](transcriptions/HCA_13_71_Full_Volume_Processed_Text_EDITED_Ver.1.3_16062024.txt) | 1656 to 1657 | 1,356 | 718,000 |
 | [HCA 13/72](transcriptions/HCA_13_72_Full_Volume_Processed_Text_EDITED_Ver.1.2_15062024.txt) | 1657 to 1659 | 1,038 | 505,000 |
 | [HCA 13/73](transcriptions/HCA_13_73_Full_Volume_Processed_Text_EDITED_Ver.1.1_20062024.txt) | 1659 to 1661 | 979 | 450,000 |
 | [HCA 13/76](transcriptions/HCA_13_76_Full_Volume_Processed_Text_EDITED_Ver.2.0_22122026.txt) | 1666 to 1669 | 181 | 70,000 |
 
-## HCA 13/69: a thematic selection on the Silver Ships
-
-**This is a selection by theme, not the volume.** [The file](transcriptions/HCA_13_69_Silver_Ships_Selection_Wiki_Text_Ver.1.0_22122026.txt) holds 436 pages, about 165,000 words, from 1654. MarineLives volunteers transcribed them by hand, mostly in 2015 and 2016. More than half the pages are only partly transcribed.
-
-- **What was chosen.** In July 2015 MarineLives photographed the part of the volume that concerns the three Silver Ships: the *Salvador* and the *Saint George* of Hamburg, and the *Sampson* of Lübeck. Eight opening pages on other matters stand at the end of the file, and transcriptions of some of the pages after them are on [an older wiki page](https://www.marinelives.org/wiki/MRP:_HCA_13/69).
-- **What is missing.** MarineLives holds about 560 images of a volume estimated at about 1,440 pages. Nearly 900 pages have not been photographed or read, so other cases heard in 1654 are largely absent. A person, ship or place not found here may still be in the volume.
-- **What is planned.** MarineLives plans to photograph the whole volume in the first half of 2027, and to read it with handwritten text recognition (HTR).
-- **How to cite it.** The volume has no folio numbers. Those in the file are MarineLives' own, and start again in each group of pages. Cite the image number, which is in every page heading.
+\* **HCA 13/69 is a selection by theme, not the volume.** It covers the cases of the three Silver Ships: the *Salvador* and the *Saint George* of Hamburg, and the *Sampson* of Lübeck. Nearly 900 of its estimated 1,440 pages have not been photographed or read, so other cases of 1654 are largely absent. MarineLives plans to photograph the whole volume in the first half of 2027, and to read it with handwritten text recognition (HTR). The volume has no folio numbers: cite the image number in the page heading. The file's opening note says more.
 
 ## Twenty volumes, mostly machine-read
 
